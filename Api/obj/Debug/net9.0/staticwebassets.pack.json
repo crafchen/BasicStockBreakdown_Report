@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelParser.exe",
+      "PackagePath": "staticwebassets\\Tools\\ExcelParser.exe"
+    },
+    {
+      "Id": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelProcess.exe",
+      "PackagePath": "staticwebassets\\Tools\\ExcelProcess.exe"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Api.props",
+      "PackagePath": "build\\Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Api.props",
+      "PackagePath": "buildMultiTargeting\\Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Api.props",
+      "PackagePath": "buildTransitive\\Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Tools/ExcelParser.exe",
+      "AssetFile": "Tools/ExcelParser.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7227577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 07:41:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelParser.x20f6voiy2.exe",
+      "AssetFile": "Tools/ExcelParser.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7227577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 07:41:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x20f6voiy2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="
+        },
+        {
+          "Name": "label",
+          "Value": "Tools/ExcelParser.exe"
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelProcess.exe",
+      "AssetFile": "Tools/ExcelProcess.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32565731"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 09:28:04 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c="
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelProcess.lwi4o68ug8.exe",
+      "AssetFile": "Tools/ExcelProcess.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32565731"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 09:28:04 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lwi4o68ug8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c="
+        },
+        {
+          "Name": "label",
+          "Value": "Tools/ExcelProcess.exe"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "R1/SXqfo620KyR3SCLL0gRnWd8ZQjBTelCe2I8eS5Zg=",
+  "Source": "Api",
+  "BasePath": "_content/Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api\\wwwroot",
+      "Source": "Api",
+      "ContentRoot": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelParser.exe",
+      "SourceId": "Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "RelativePath": "Tools/ExcelParser#[.{fingerprint}]?.exe",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "x20f6voiy2",
+      "Integrity": "1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Tools\\ExcelParser.exe"
+    },
+    {
+      "Identity": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelProcess.exe",
+      "SourceId": "Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "RelativePath": "Tools/ExcelProcess#[.{fingerprint}]?.exe",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lwi4o68ug8",
+      "Integrity": "tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Tools\\ExcelProcess.exe"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Tools/ExcelParser.exe",
+      "AssetFile": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelParser.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7227577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 07:41:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelParser.x20f6voiy2.exe",
+      "AssetFile": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelParser.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7227577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 07:41:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "x20f6voiy2"
+        },
+        {
+          "Name": "label",
+          "Value": "Tools/ExcelParser.exe"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelProcess.exe",
+      "AssetFile": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelProcess.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32565731"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 09:28:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c="
+        }
+      ]
+    },
+    {
+      "Route": "Tools/ExcelProcess.lwi4o68ug8.exe",
+      "AssetFile": "d:\\Project\\ParkCorp\\BasicStockBreakdown_Report\\Api\\wwwroot\\Tools\\ExcelProcess.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32565731"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 03 Jan 2026 09:28:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lwi4o68ug8"
+        },
+        {
+          "Name": "label",
+          "Value": "Tools/ExcelProcess.exe"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K+5o9c="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Api/Tools/ExcelParser.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Tools\ExcelParser.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7227577"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u00221689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\u0022"},{"Name":"Last-Modified","Value":"Sat, 03 Jan 2026 07:41:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Api/Tools/ExcelParser.x20f6voiy2.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Tools\ExcelParser.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"x20f6voiy2"},{"Name":"integrity","Value":"sha256-1689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME="},{"Name":"label","Value":"_content/Api/Tools/ExcelParser.exe"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7227577"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u00221689Yx0SDGmg5eyJKeb/CAmbaQo6mLu7Y6wOH9bE9ME=\u0022"},{"Name":"Last-Modified","Value":"Sat, 03 Jan 2026 07:41:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Api/Tools/ExcelProcess.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Tools\ExcelProcess.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K\u002B5o9c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"32565731"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K\u002B5o9c=\u0022"},{"Name":"Last-Modified","Value":"Sat, 03 Jan 2026 09:28:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Api/Tools/ExcelProcess.lwi4o68ug8.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Tools\ExcelProcess.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lwi4o68ug8"},{"Name":"integrity","Value":"sha256-tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K\u002B5o9c="},{"Name":"label","Value":"_content/Api/Tools/ExcelProcess.exe"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"32565731"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022tSjOQ0lGIGkYkAYSAbIfdEoPh5VzLPSkTh6K6K\u002B5o9c=\u0022"},{"Name":"Last-Modified","Value":"Sat, 03 Jan 2026 09:28:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
